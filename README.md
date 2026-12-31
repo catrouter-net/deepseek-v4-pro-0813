@@ -1,4 +1,4 @@
-# DeepSeek V4-Pro 0813 中转站推荐：国内直连、可试用、2026 单价与接入方式
+# DeepSeek V4-Pro 0813 中转站推荐：国内直连、可试用、2027 单价与接入方式
 
 > V4-Pro 的 8 月 13 日迭代版本，开源阵营里推理能力的天花板一档。
 
@@ -169,7 +169,7 @@ A：自建只适合有专职运维的团队，线路、扩容、故障切换、�
 ## 延伸阅读
 
 - [DeepSeek V4-Pro 0813 中转站说明（参数、单价、适用场景）](https://catrouter-net.github.io/catrouter-hub/models/deepseek-v4-pro-0813/)
-- [2026 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
+- [2027 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
 - [模型价格测算：一个月大概花多少](https://catrouter-net.github.io/catrouter-hub/price/)
 - [三步接入与六个常见报错](https://catrouter-net.github.io/catrouter-hub/setup/)
 
